@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/startmenu.unity
     guid: 331104a45825a2d4692a33a179770301
   - enabled: 1
-    path: Assets/UltrakillRipoff.unity
+    path: Assets/Scenes/UltrakillRipoff.unity
     guid: b7e26734664ad414e98900dce8682221
   - enabled: 1
     path: Assets/Scenes/settings.unity

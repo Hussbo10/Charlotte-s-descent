@@ -215,7 +215,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer()
     {
-        Debug.Log("Moving Player");
         // Calculate Mov Direction
         moveDirection = Orientation.forward * verticalInput + Orientation.right * horizontalInput;
 
