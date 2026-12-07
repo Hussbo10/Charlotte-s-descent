@@ -77,7 +77,9 @@ public class EnemyAi : MonoBehaviour
         // Make sure enemy doesn't move
         agent.SetDestination(transform.position);
 
-        transform.LookAt(new Vector3(player.transform.position.x, -2f, player.transform.position.z));
+        Vector3 pos = player.transform.position;
+        pos.y = transform.position.y;
+        transform.LookAt(pos);
 
         if (!alreadyAttacked)
         {
