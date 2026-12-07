@@ -126,6 +126,7 @@ GameObject:
   - component: {fileID: 23794682892039253}
   - component: {fileID: 5826498323807508673}
   - component: {fileID: 6795099703332433069}
+  - component: {fileID: 6349725769221466190}
   m_Layer: 0
   m_Name: RangedEnemy
   m_TagString: Enemy
@@ -225,7 +226,21 @@ MonoBehaviour:
   timeBetweenAttacks: 5
   sightRange: 15
   attackRange: 10
+  enemyHealth: 0
   enemyDamage: 10
   projectileSpeed: 30
   playerInSightRange: 0
   playerInAttackRange: 0
+--- !u!114 &6349725769221466190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6749979146335813138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b187cbced76bfed4497aa4f136babb47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Target
+  Health: 100

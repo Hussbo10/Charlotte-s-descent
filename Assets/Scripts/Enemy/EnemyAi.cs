@@ -22,6 +22,7 @@ public class EnemyAi : MonoBehaviour
     bool alreadyAttacked;
 
     [Header("Stats")]
+    public float enemyHealth;
     public float sightRange, attackRange;
     public float enemyDamage;
     public bool playerInSightRange, playerInAttackRange;

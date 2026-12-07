@@ -24,6 +24,7 @@ public class rangedEnemyAi : MonoBehaviour
 
     [Header("Stats")]
     public float sightRange, attackRange;
+    public float enemyHealth;
     public float enemyDamage;
     public float projectileSpeed;
     public bool playerInSightRange, playerInAttackRange;
