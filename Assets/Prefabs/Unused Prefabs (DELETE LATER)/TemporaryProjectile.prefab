@@ -154,3 +154,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::projectileScript
   playerStats: {fileID: 0}
+  player: {fileID: 0}

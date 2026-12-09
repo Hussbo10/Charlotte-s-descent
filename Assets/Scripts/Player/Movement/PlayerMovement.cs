@@ -99,11 +99,6 @@ public class PlayerMovement : MonoBehaviour
             rb.linearDamping = GroundDrag;
         else
             rb.linearDamping = 0;
-
-        if (DisplayDebugText)
-        {
-            moveStateText.text = " " + State;
-        }
     }
 
     private void MyInput()

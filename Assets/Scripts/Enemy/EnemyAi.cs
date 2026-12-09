@@ -52,7 +52,6 @@ public class EnemyAi : MonoBehaviour
 
     private void Patrolling() 
     {
-        Debug.Log("Patrolling");
         if (!walkPointSet)
             SearchWalkPoint();
 
@@ -68,13 +67,11 @@ public class EnemyAi : MonoBehaviour
 
     private void ChasePlayer()
     {
-        Debug.Log("Chasing");
         agent.SetDestination(player.position);
     }
 
     private void AttackPlayer()
     {
-        Debug.Log("Attacking");
         // Make sure enemy doesn't move
         agent.SetDestination(transform.position);
 
