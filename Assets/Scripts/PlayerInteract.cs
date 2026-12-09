@@ -19,8 +19,10 @@ public class PlayerInteract : MonoBehaviour
     void Update()
     {
         if(Input.GetKeyDown(KeyCode.E)){
+            Debug.Log("EDOWN");
             Ray r = new Ray(InteractorSource.position,InteractorSource.forward);
             if(Physics.Raycast(r,out RaycastHit hitInfo,InteractRange)){
+                Debug.Log("HIT");
                 if (hitInfo.collider.gameObject.TryGetComponent(out IInteractable interactObj)){
                     interactObj.Interact();
                 }

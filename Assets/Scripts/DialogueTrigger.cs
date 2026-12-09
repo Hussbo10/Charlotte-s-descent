@@ -8,6 +8,7 @@ public class DialogueTrigger : MonoBehaviour, IInteractable
     public bool IsDialogueDone = true;
 
     public void Interact(){
+        Debug.Log("67");
         if(IsDialogueDone){
             Debug.Log("67");
             Script.StartFromEvent();
