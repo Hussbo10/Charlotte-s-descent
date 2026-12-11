@@ -58,6 +58,8 @@ public class PlayerMovement : MonoBehaviour
 
     Rigidbody rb;
 
+    public bool Freeze = false;
+
     public MovementState State;
     public enum MovementState
     {
@@ -90,7 +92,10 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        MyInput();
+        if(Freeze == false){
+            MyInput();
+        }
+        
         SpeedControl();
         StateHandler();
 

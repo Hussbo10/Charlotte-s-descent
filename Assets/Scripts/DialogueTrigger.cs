@@ -6,6 +6,7 @@ public class DialogueTrigger : MonoBehaviour, IInteractable
     public GameObject DialogueBox;
     public Dialogue Script;
     public bool IsDialogueDone = true;
+    public bool finish = false;
 
     public void Interact(){
         Debug.Log("67");
@@ -13,6 +14,7 @@ public class DialogueTrigger : MonoBehaviour, IInteractable
             Debug.Log("67");
             Script.StartFromEvent();
             IsDialogueDone = false;
+            
         }
        
     }

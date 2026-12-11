@@ -15,6 +15,7 @@ public class Dialogue : MonoBehaviour
     public Image portrait;
 
     public DialogueTrigger trigger;
+    public PlayerMovement movement;
 
     public string[] lines;
     public string[] names;
@@ -45,6 +46,8 @@ public class Dialogue : MonoBehaviour
     }
     void startDialogue(){
         gameObject.SetActive(true);
+        //freeze the Player
+        movement.Freeze = true;
         index = 0;
         textComponent.text = string.Empty;
         nameComponent.text = names[index];
@@ -62,6 +65,8 @@ public class Dialogue : MonoBehaviour
             StartCoroutine(TypeLine());
         } else {
             trigger.IsDialogueDone = true;
+            trigger.finish = true;
+            movement.Freeze = false;
             gameObject.SetActive(false);
         }
     }

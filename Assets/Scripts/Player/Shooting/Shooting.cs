@@ -7,12 +7,13 @@ public class Shooting : MonoBehaviour
     public Transform firePoint;
     public Transform orientation;
     public float shootRange;
+    public AudioSource gunshot;
 
     public playerStats playerStats;
 
     void Update()
     {
-        if (Input.GetKeyDown(shootKey))
+        if (Input.GetKeyDown(shootKey) && Time.timeScale == 1)
         {
             Shoot();
         }
@@ -20,6 +21,7 @@ public class Shooting : MonoBehaviour
 
     public void Shoot() 
     {
+        gunshot.Play();
         RaycastHit hit;
         if (Physics.Raycast(firePoint.transform.position, orientation.transform.forward, out hit, shootRange))
         {
