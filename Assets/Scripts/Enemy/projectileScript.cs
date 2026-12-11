@@ -18,9 +18,9 @@ public class projectileScript : MonoBehaviour
             playerStats.health -= 10;
             Destroy(gameObject);
         }
-        else if (collision.gameObject.tag == "Object")
-        {
-            Destroy(gameObject);
-        }
+      //  else if (collision.gameObject.tag == "Object")
+       // {
+       //     Destroy(gameObject);
+        //}
     }
 }

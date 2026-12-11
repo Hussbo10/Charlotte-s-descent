@@ -48,7 +48,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -165,7 +165,7 @@ MonoBehaviour:
   walkPointRange: 5
   timeBetweenAttacks: 0.5
   enemyHealth: 0
-  sightRange: 15
+  sightRange: 25
   attackRange: 1
   enemyDamage: 10
   playerInSightRange: 0
@@ -182,7 +182,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b187cbced76bfed4497aa4f136babb47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Target
-  Health: 10
+  Health: 50
 --- !u!1 &1971190974649774323
 GameObject:
   m_ObjectHideFlags: 0
