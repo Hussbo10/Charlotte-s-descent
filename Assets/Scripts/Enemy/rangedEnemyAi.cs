@@ -54,7 +54,6 @@ public class rangedEnemyAi : MonoBehaviour
 
     private void Patrolling()
     {
-        Debug.Log("Patrolling");
         if (!walkPointSet)
             SearchWalkPoint();
 
@@ -70,13 +69,11 @@ public class rangedEnemyAi : MonoBehaviour
 
     private void ChasePlayer()
     {
-        Debug.Log("Chasing");
         agent.SetDestination(player.position);
     }
 
     private void AttackPlayer()
     {
-        Debug.Log("Attacking");
         // Make sure enemy doesn't move
         agent.SetDestination(transform.position);
 
@@ -87,7 +84,7 @@ public class rangedEnemyAi : MonoBehaviour
         if (!alreadyAttacked)
         {
             // Attack 
-            Rigidbody rb = Instantiate(projectile, new Vector3(transform.position.x, transform.position.y + 1.5f, transform.position.z), Quaternion.identity).GetComponent<Rigidbody>();
+            Rigidbody rb = Instantiate(projectile, new Vector3(transform.position.x, transform.position.y + 2.5f, transform.position.z), Quaternion.identity).GetComponent<Rigidbody>();
             rb.AddForce(transform.forward * projectileSpeed, ForceMode.Impulse);
         
             alreadyAttacked = true;
