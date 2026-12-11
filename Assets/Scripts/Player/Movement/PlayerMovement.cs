@@ -84,7 +84,7 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate()
     {
         //ground Check
-        grounded = Physics.Raycast(new Vector3(transform.position.x, transform.position.y + 1f, transform.position.z), Vector3.down, playerHeight * 0.5f, WhatIsGround);
+        grounded = Physics.Raycast(new Vector3(transform.position.x, transform.position.y + 1.8f, transform.position.z), Vector3.down, playerHeight * 0.5f, WhatIsGround);
         MovePlayer();
     }
 
@@ -99,11 +99,6 @@ public class PlayerMovement : MonoBehaviour
             rb.linearDamping = GroundDrag;
         else
             rb.linearDamping = 0;
-
-        if (DisplayDebugText)
-        {
-            moveStateText.text = " " + State;
-        }
     }
 
     private void MyInput()
