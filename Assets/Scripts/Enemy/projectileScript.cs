@@ -23,4 +23,10 @@ public class projectileScript : MonoBehaviour
        //     Destroy(gameObject);
         //}
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "Player")
+            playerStats.health -= 10;
+    }
 }
