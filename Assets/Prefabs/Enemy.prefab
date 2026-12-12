@@ -167,7 +167,7 @@ MonoBehaviour:
   enemyHealth: 0
   sightRange: 25
   attackRange: 1
-  enemyDamage: 10
+  enemyDamage: 0
   playerInSightRange: 0
   playerInAttackRange: 0
 --- !u!114 &7056981274827204238
