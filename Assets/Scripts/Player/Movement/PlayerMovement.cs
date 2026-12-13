@@ -6,6 +6,10 @@ using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [SerializeField] private AudioClip walkSoundClip;
+
+    private AudioSource audioSource;
+
     [Header("Movement")]
     private float MoveSpeed;
     public float walkSpeed;
@@ -72,6 +76,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     {
+        audioSource = GetComponent<AudioSource>();
         playerSlide = GetComponent<PlayerSlide>();
         rb = GetComponent<Rigidbody>();
         rb.freezeRotation = true;
@@ -210,6 +215,8 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer()
     {
+        audioSource.clip = walkSoundClip;
+        audioSource.Play();
         // Calculate Mov Direction
         moveDirection = Orientation.forward * verticalInput + Orientation.right * horizontalInput;
 
