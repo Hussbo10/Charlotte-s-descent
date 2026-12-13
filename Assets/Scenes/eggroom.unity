@@ -3867,11 +3867,11 @@ PrefabInstance:
     - target: {fileID: 8426579784153134254, guid: fb719d3fb579e6d46a5e8baabf7e6fe4, type: 3}
       propertyPath: 'icons.Array.data[2]'
       value: 
-      objectReference: {fileID: 4624575743536719054, guid: e23a0d85cf1fb20458eb000482642380, type: 3}
+      objectReference: {fileID: 2822059884707197711, guid: 59d7f93a0c8eaf54e9375561a0dc580d, type: 3}
     - target: {fileID: 8426579784153134254, guid: fb719d3fb579e6d46a5e8baabf7e6fe4, type: 3}
       propertyPath: 'icons.Array.data[3]'
       value: 
-      objectReference: {fileID: -1124873013385183988, guid: 244ed60a38cf6ee429eeaab681b625a6, type: 3}
+      objectReference: {fileID: -8834976438185078523, guid: 8fd6ce27c90b37c49acd13feb26745b5, type: 3}
     - target: {fileID: 8426579784153134254, guid: fb719d3fb579e6d46a5e8baabf7e6fe4, type: 3}
       propertyPath: 'icons.Array.data[4]'
       value: 
