@@ -27,7 +27,7 @@ public class Shooting : MonoBehaviour
 
     public void Shoot() 
     {
-        shootAnim.SetBool("Shoot", true);
+        //shootAnim.SetBool("Shoot", true);
 
         gunshot.Play();
         RaycastHit hit;

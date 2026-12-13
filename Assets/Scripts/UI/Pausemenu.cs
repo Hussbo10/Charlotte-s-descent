@@ -34,7 +34,9 @@ public class Pausemenu : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
     }
-
+    public void quit(){
+        Application.Quit();
+    }
     
 
     // Invoked when the value of the slider changes.
