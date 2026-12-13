@@ -10,6 +10,8 @@ public class EnemyAi : MonoBehaviour
     public playerStats playerStats;
     public Transform player;
 
+    Animator enemyAnim;
+
     public LayerMask whatIsGround, whatIsPlayer;
 
     [Header("Patrolling")]
@@ -29,6 +31,7 @@ public class EnemyAi : MonoBehaviour
 
     private void Awake()
     {
+        enemyAnim = GetComponent<Animator>();
         player = GameObject.Find("Player").transform;
         agent = GetComponent<NavMeshAgent>();
         playerStats = player.GetComponent<playerStats>();
@@ -67,6 +70,7 @@ public class EnemyAi : MonoBehaviour
 
     private void ChasePlayer()
     {
+        enemyAnim.SetBool("Attack", false);
         agent.SetDestination(player.position);
     }
 
@@ -74,6 +78,9 @@ public class EnemyAi : MonoBehaviour
     {
         // Make sure enemy doesn't move
         agent.SetDestination(transform.position);
+
+        // Start animation
+        enemyAnim.SetBool("Attack", true);
 
         Vector3 pos = player.transform.position;
         pos.y = transform.position.y;
