@@ -90,7 +90,7 @@ public class rangedEnemyAi : MonoBehaviour
 
         if (!alreadyAttacked)
         {
-            // Attack 
+            // Attack  
             Rigidbody rb = Instantiate(projectile, new Vector3(transform.position.x, transform.position.y + 2.5f, transform.position.z), Quaternion.identity).GetComponent<Rigidbody>();
             rb.AddForce(transform.forward * projectileSpeed, ForceMode.Impulse);
         
