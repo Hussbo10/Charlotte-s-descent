@@ -1,4 +1,5 @@
 using NUnit.Framework.Constraints;
+using System.Collections;
 using UnityEngine;
 
 public class Shooting : MonoBehaviour
@@ -6,6 +7,8 @@ public class Shooting : MonoBehaviour
     [SerializeField] private AudioClip shootSoundClip;
 
     private AudioSource audioSource;
+
+    Animator gunAnim;
 
     public KeyCode shootKey;
     public Transform firePoint;
@@ -19,6 +22,7 @@ public class Shooting : MonoBehaviour
 
     private void Awake()
     {
+        gunAnim = GetComponentInChildren<Animator>();
         audioSource = GetComponent<AudioSource>();
     }
 
@@ -43,6 +47,8 @@ public class Shooting : MonoBehaviour
         audioSource.clip = shootSoundClip;
         audioSource.Play();
 
+        StartCoroutine(Resetanimation());
+
         RaycastHit hit;
         if (Physics.Raycast(firePoint.transform.position, orientation.transform.forward, out hit, shootRange))
         {
@@ -54,5 +60,17 @@ public class Shooting : MonoBehaviour
                 target.DealDamage(playerStats.damage);
             }
         }
+    }
+
+    IEnumerator Resetanimation() 
+    {
+        // Play animation
+        gunAnim.SetBool("Shoot", true);
+
+        yield return new WaitForSeconds(1.5f);
+
+        gunAnim.SetBool("Shoot", false);
+
+        yield return null;
     }
 }
