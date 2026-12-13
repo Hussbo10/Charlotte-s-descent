@@ -3,6 +3,10 @@ using UnityEngine;
 
 public class Shooting : MonoBehaviour
 {
+    [SerializeField] private AudioClip shootSoundClip;
+
+    private AudioSource audioSource;
+
     public KeyCode shootKey;
     public Transform firePoint;
     public Transform orientation;
@@ -12,6 +16,11 @@ public class Shooting : MonoBehaviour
     private bool ableToShoot = true;
 
     public playerStats playerStats;
+
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
 
     void Update()
     {
@@ -30,6 +39,10 @@ public class Shooting : MonoBehaviour
 
     public void Shoot() 
     {
+        // Play sound effect
+        audioSource.clip = shootSoundClip;
+        audioSource.Play();
+
         RaycastHit hit;
         if (Physics.Raycast(firePoint.transform.position, orientation.transform.forward, out hit, shootRange))
         {

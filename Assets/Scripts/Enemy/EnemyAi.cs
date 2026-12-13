@@ -10,6 +10,10 @@ public class EnemyAi : MonoBehaviour
     public playerStats playerStats;
     public Transform player;
 
+    [SerializeField] private AudioClip swordSoundClip;
+
+    private AudioSource audioSource;
+
     Animator enemyAnim;
 
     public LayerMask whatIsGround, whatIsPlayer;
@@ -31,6 +35,7 @@ public class EnemyAi : MonoBehaviour
 
     private void Awake()
     {
+        audioSource = GetComponent<AudioSource>();
         enemyAnim = GetComponent<Animator>();
         player = GameObject.Find("Player").transform;
         agent = GetComponent<NavMeshAgent>();
@@ -81,6 +86,10 @@ public class EnemyAi : MonoBehaviour
 
         // Start animation
         enemyAnim.SetBool("Attack", true);
+
+        // Play sound
+        audioSource.clip = swordSoundClip;
+        audioSource.Play();
 
         Vector3 pos = player.transform.position;
         pos.y = transform.position.y;
