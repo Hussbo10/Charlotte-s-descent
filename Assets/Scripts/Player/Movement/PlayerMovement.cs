@@ -215,8 +215,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer()
     {
-        audioSource.clip = walkSoundClip;
-        audioSource.Play();
         // Calculate Mov Direction
         moveDirection = Orientation.forward * verticalInput + Orientation.right * horizontalInput;
 
