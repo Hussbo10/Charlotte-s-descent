@@ -11,6 +11,12 @@ public class Shooting : MonoBehaviour
 
     public playerStats playerStats;
 
+    Animator shootAnim;
+
+    private void Awake()
+    {
+        shootAnim = GetComponentInChildren<Animator>();
+    }
     void Update()
     {
         if (Input.GetKeyDown(shootKey) && Time.timeScale == 1)
@@ -21,6 +27,8 @@ public class Shooting : MonoBehaviour
 
     public void Shoot() 
     {
+        shootAnim.SetBool("Shoot", true);
+
         gunshot.Play();
         RaycastHit hit;
         if (Physics.Raycast(firePoint.transform.position, orientation.transform.forward, out hit, shootRange))
